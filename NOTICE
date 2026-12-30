@@ -1,0 +1,3 @@
+Better Totem of Undying by CerbonXD, GPL-3.0-only.
+https://github.com/CerbonXD/BetterTotemOfUndying/tree/62db3b8df93e5a323212dae6dfb7cc31d265a935
+Modified by JustHari01 on 2026-12-30 for Fabric 1.21.1. Updated registry, enchantment, effect and loader calls, item tags and dependencies. Uses native game and Fabric APIs instead of Cerbons API. Removed development test mixins.

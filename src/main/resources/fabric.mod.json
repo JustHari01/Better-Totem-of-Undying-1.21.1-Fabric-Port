@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "better_totem_of_undying",
+  "version": "${version}",
+  "name": "Better Totem of Undying (UNOFFICIAL)",
+  "description": "Configurable totem behavior and extra protections for Fabric 1.21.1.",
+  "authors": [
+    "CerbonXD"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Better-Totem-of-Undying-1.21.1-Fabric-Port"
+  },
+  "license": "GPL-3.0-only",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cerbon.better_totem_of_undying.fabric.BetterTotemOfUndyingFabric"
+    ],
+    "client": [
+      "com.cerbon.better_totem_of_undying.fabric.BetterTotemOfUndyingFabric"
+    ],
+    "modmenu": [
+      "com.cerbon.better_totem_of_undying.fabric.client.BTUConfigMenu"
+    ]
+  },
+  "mixins": [
+    "better_totem_of_undying-common.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.1",
+    "fabricloader": ">=0.16.14",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cloth-config": ">=15.0.140"
+  },
+  "contributors": [
+    "JustHari01"
+  ],
+  "suggests": {
+    "modmenu": "11.x",
+    "trinkets": ">=3.10.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.cerbon.better_totem_of_undying.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "entity.LivingEntityMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
